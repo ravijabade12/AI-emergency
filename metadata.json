@@ -1,0 +1,7 @@
+{
+  "name": "Emergency Copilot",
+  "description": "AI-powered real-time emergency assistant providing structured guidance and actionable steps.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
